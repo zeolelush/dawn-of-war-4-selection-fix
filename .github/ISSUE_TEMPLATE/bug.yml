@@ -1,0 +1,36 @@
+name: "🐞 Не работает / Bug report"
+description: "Что-то работает не так / Something doesn't work"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Спасибо, что пишешь! Можно по-русски или по-английски.
+        Thanks for reporting! Russian or English is fine.
+  - type: textarea
+    id: what
+    attributes:
+      label: "Что случилось? / What happened?"
+      description: "Что нажал, что ожидал, что получилось / What you pressed, what you expected, what happened"
+    validations:
+      required: true
+  - type: dropdown
+    id: keys
+    attributes:
+      label: "Клавиши групп / Group keys"
+      options:
+        - "1–0 (по умолчанию / default)"
+        - "Другие / Other"
+  - type: input
+    id: version
+    attributes:
+      label: "Версия программы / Tool version"
+      description: "Правый клик по значку H в трее → наведи / Right-click the H tray icon → hover"
+      placeholder: "v1.1.0"
+  - type: checkboxes
+    id: admin
+    attributes:
+      label: "Проверил / Checked"
+      options:
+        - label: "Нажимал Ctrl+Alt+F12 в игре / Pressed Ctrl+Alt+F12 in game"
+        - label: "Игра запущена от администратора / Game runs as administrator"
