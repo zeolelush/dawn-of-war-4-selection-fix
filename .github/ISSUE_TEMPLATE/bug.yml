@@ -25,7 +25,7 @@ body:
     id: version
     attributes:
       label: "Версия программы / Tool version"
-      description: "Правый клик по значку H в трее → наведи / Right-click the H tray icon → hover"
+      description: "Правый клик по exe → Свойства → Подробно / Right-click the exe → Properties → Details"
       placeholder: "v1.1.0"
   - type: checkboxes
     id: admin
